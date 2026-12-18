@@ -11,6 +11,10 @@ Explore authorization holds, credit limits, refunds, and cashback using two virt
 3. Refund $12.50. The receipt now shows a net charge of $25.00 and $0.75 cashback.
 4. Open **Activity log** to see how the hold, posted balance and rewards reconcile. Use the avatar menu to reset the demo.
 
+## Manage cards
+
+Open **Cards** and choose **Remove card**. After confirmation, new payments on that card are blocked. Existing holds, refunds, history and cashback remain available. Choose **Restore** under **Removed cards** to put it back in the wallet.
+
 ## Engineering overview
 
 The full project uses a React and TypeScript client, Node.js and Express REST APIs, MySQL transactions, and Docker. Automated tests cover concurrent retries, overspending, refund races, access boundaries and reconciliation.
